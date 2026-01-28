@@ -40,3 +40,22 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# dependencies
+node_modules/
+**/node_modules/
+
+# build outputs
+dist/
+**/dist/
+build/
+**/build/
+
+# angular cache
+.angular/
+**/.angular/
+
+# env
+.env
+*.log
+
