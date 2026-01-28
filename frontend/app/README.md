@@ -1,59 +1,141 @@
-# App
+# 🐳 Docker Whale Tasks
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.1.8.
+**Whale Tasks** is a full-stack CRUD task management demo built with **Angular**, **Express.js**, and **MySQL**, running entirely on **Docker Compose**.  
+The project focuses on clean architecture, real-world UI/UX patterns, and a playful whale-themed design.
 
-## Development server
+---
 
-To start a local development server, run:
+## ✨ Features
 
-```bash
-ng serve
+- ✅ Create / Read / Update / Delete (CRUD) tasks
+- 🐳 Whale-themed modern UI
+- 🧩 Angular Standalone Components
+- 🪟 Custom confirmation modal (Delete)
+- 🎉 Success modal with auto-close (3 seconds)
+- 🐬 Status & priority badges
+- 🔄 Real-time data refresh
+- 📦 Docker Compose for full-stack setup
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- **Angular (Standalone Components)**
+- HTML / CSS (custom styling, no UI framework)
+- FormsModule (template-driven forms)
+
+### Backend
+
+- **Node.js**
+- **Express.js**
+- RESTful API
+
+### Database
+
+- **MySQL**
+
+### DevOps
+
+- **Docker**
+- **Docker Compose**
+
+---
+
+## 📁 Project Structure
+
+```text
+Docker-Whale-Tasks/
+│
+├── frontend/                   # Angular application
+│   ├── app/
+│   │   └── whale-tasks/         # Main feature component
+│   │       ├── whale-tasks.component.ts
+│   │       ├── whale-tasks.component.html
+│   │       └── whale-tasks.component.css
+│   └── Dockerfile
+│
+├── backend/                    # Express API
+│   ├── routes/
+│   ├── controllers/
+│   ├── services/
+│   ├── server.js
+│   └── Dockerfile
+│
+├── docker-compose.yml
+└── README.md
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## 🚀 Getting Started
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### 1️⃣ Prerequisites
 
-```bash
-ng generate component component-name
-```
+Make sure you have installed:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+- Docker
+- Docker Compose
 
-```bash
-ng generate --help
-```
+---
 
-## Building
-
-To build the project run:
+### 2️⃣ Run the Project
 
 ```bash
-ng build
+docker-compose up --build
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+### 3️⃣ Access the Application
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+| Service     | URL                   |
+| ----------- | --------------------- |
+| Frontend    | http://localhost:4200 |
+| Backend API | http://localhost:3000 |
 
-```bash
-ng test
+---
+
+## 🧪 API Endpoints (Example)
+
+```http
+GET    /tasks
+POST   /tasks
+PUT    /tasks/:id
+DELETE /tasks/:id
 ```
 
-## Running end-to-end tests
+---
 
-For end-to-end (e2e) testing, run:
+## 🎨 UI Preview
 
-```bash
-ng e2e
-```
+- Create & edit tasks with status and priority
+- Confirmation modal before deleting
+- Success notification after create / update / delete
+- Responsive layout (desktop & mobile)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## 📌 Learning Goals
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+This project was built to practice and demonstrate:
+
+- Full-stack CRUD workflow
+- Angular Standalone architecture
+- Clean UI/UX without external UI libraries
+- Docker-based development environment
+- Separation of frontend & backend concerns
+
+---
+
+## 📄 License
+
+This project is for **learning and demonstration purposes only**.
+
+---
+
+## 🙌 Author
+
+**Phakim Sanguanpat**  
+GitHub: https://github.com/TurkPhakim
